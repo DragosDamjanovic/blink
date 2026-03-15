@@ -1,0 +1,3 @@
+{
+  "extends": "@blink/config/tsconfig.base.json"
+}
